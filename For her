@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      font-family: 'Georgia', serif;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+    .card {
+      max-width: 600px;
+      margin: 60px auto;
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.2em;
+    }
+    p {
+      font-size: 1.1em;
+      line-height: 1.7;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 30px;
+      font-style: italic;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>To You, My Love ❤️</h1>
+
+    <p>
+      I don’t know how to put everything I feel into words,
+      but I want you to know this — you matter to me more
+      than I ever expected someone could.
+    </p>
+
+    <p>
+      Loving you feels like choosing you every day,
+      even on the hard days, even when I’m scared.
+      Losing you is something my heart simply can’t accept.
+    </p>
+
+    <p>
+      No matter what happens, no matter where life takes us,
+      a part of me will always choose you.
+    </p>
+
+    <div class="footer">
+      Forever yours,<br>
+      — Your Love
+    </div>
+  </div>
+</body>
+</html>
